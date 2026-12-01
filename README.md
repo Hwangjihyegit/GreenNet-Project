@@ -83,7 +83,7 @@ GreenNet은 지역별 인구·복지 관련 공공데이터를 수집·전처리
 ## 8. 실행 방법
 
 ```bash
-git clone https://github.com/[대표계정]/greennet.git
+git clone https://github.com/ghkd7611@dongyang.ac.kr/greennet.git
 cd greennet
 python app.py
 ```
