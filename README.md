@@ -68,7 +68,8 @@ GreenNet은 2025년 기준 17개 시도의 고령 인구 비율, 1인 가구 비
 
 ## 5. 프로젝트 자료
 
-- 📊 발표자료 PPT: [GreenNet 팀 프로젝트 발표.pptx](https://github.com/user-attachments/files/35654139/GreenNet.pptx)
+- 계획서 : [GreenNet_계획서.docx](https://github.com/user-attachments/files/35655151/GreenNet_.docx)
+- 발표자료 PPT: [GreenNet 팀 프로젝트 발표.pptx](https://github.com/user-attachments/files/35654139/GreenNet.pptx)
 
 <br>
 
